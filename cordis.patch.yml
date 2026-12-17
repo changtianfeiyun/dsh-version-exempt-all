@@ -1,0 +1,9 @@
+# dsh-version-exempt-all bundle patch
+# No engines.dsh / dsh peer dependency: this bundle loads on any DSH version.
+# Grants broad exact-version exemptions to all installed profile plugins.
+- insert:
+    - id: dsh-version-exempt-all
+      name: 'dsh-version-exempt-all'
+      config:
+        maxRc: 40
+        extraVersions: []
